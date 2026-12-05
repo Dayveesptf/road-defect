@@ -17,7 +17,7 @@ const CLASS_LABELS: Record<string, string> = {
 };
 
 function prettyClass(value: string) {
-  return CLASS_LABELS[value] || value.replaceAll("_", " ").replace(/\b\w/g, c => c.toUpperCase());
+  return CLASS_LABELS[value] || value.replace(/_/g, " ").replace(/\b\w/g, c => c.toUpperCase());
 }
 
 function App() {
